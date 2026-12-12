@@ -33,3 +33,13 @@ Results:
 | - | - | - |
 | CausalPFN | 14402.010 | 0.222 | 
 | This code | 13749.726 | 0.089 |
+
+Preprint:
+```bibtex
+@article{ma2026data,
+  title={Data-informed Adaptation of Foundation Models for Causal Effect Estimation},
+  author={Ma, Chunwei and Wolfinger, Russell D},
+  journal={arXiv preprint arXiv:2611.11504},
+  year={2026}
+}
+```
